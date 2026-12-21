@@ -30,7 +30,7 @@ repos:
 
   # Run the Ruff linter.
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.17.7
+    rev: v0.17.8
     hooks:
       # Linter
       - id: ruff-check
@@ -46,7 +46,7 @@ repos:
       additional_dependencies: ["bandit[toml]"]
 
   - repo: https://github.com/tox-dev/pyproject-fmt
-    rev: v2.31.4
+    rev: v2.31.6
     hooks:
       - id: pyproject-fmt
 
